@@ -1,13 +1,5 @@
 # Shorten
 
-Shorten es un acortador de URLs full stack que te permite convertir enlaces largos en versiones más cortas y fáciles de compartir.  
-
-El proyecto está dividido en dos carpetas: **frontend** y **backend**, cada una con instrucciones detalladas para instalar, configurar y utilizar la aplicación de manera independiente.
-
------
-
-# Shorten
-
 **Shorten** es un acortador de URLs full stack que convierte enlaces largos en versiones cortas y fáciles de compartir. Ideal para aplicaciones web, redes sociales o cualquier caso donde necesites enlaces limpios y manejables.
 
 ## Características
